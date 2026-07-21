@@ -1,0 +1,61 @@
+.activity-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  margin-top: 30px;
+}
+
+.activity-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.activity-header h2 {
+  font-size: 22px;
+  color: #2f4a61;
+}
+
+.activity-empty {
+  color: #888;
+  text-align: center;
+  padding: 25px 0;
+}
+
+.activity-item {
+  border-left: 4px solid #5f8396;
+  padding: 18px;
+  margin-bottom: 18px;
+  background: #f8f5ef;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.activity-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.activity-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  color: #2f4a61;
+  margin-bottom: 14px;
+}
+
+.activity-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #555;
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+.activity-item:not(:last-child) {
+  margin-bottom: 20px;
+}
